@@ -1,0 +1,51 @@
+# Geotechnical Engineering — Naas
+
+> Geotechnical engineering services in Naas, Ireland.
+
+## Services
+- [Anchors](https://naas.geotechnical-engineering.co/anchors/)
+- [Atterberg Limits](https://naas.geotechnical-engineering.co/atterberg-limits/)
+- [Cbr Road](https://naas.geotechnical-engineering.co/cbr-road/)
+- [Cpt Test](https://naas.geotechnical-engineering.co/cpt-test/)
+- [Deep Excavations](https://naas.geotechnical-engineering.co/deep-excavations/)
+- [Excavations](https://naas.geotechnical-engineering.co/excavations/)
+- [Flexible Pavement](https://naas.geotechnical-engineering.co/flexible-pavement/)
+- [Footings](https://naas.geotechnical-engineering.co/footings/)
+- [Foundations](https://naas.geotechnical-engineering.co/foundations/)
+- [Geophysics](https://naas.geotechnical-engineering.co/geophysics/)
+- [Grain Size](https://naas.geotechnical-engineering.co/grain-size/)
+- [Ground Improvement](https://naas.geotechnical-engineering.co/ground-improvement/)
+- [Grouting](https://naas.geotechnical-engineering.co/grouting/)
+- [In Situ Permeability](https://naas.geotechnical-engineering.co/in-situ-permeability/)
+- [Investigation](https://naas.geotechnical-engineering.co/investigation/)
+- [Lab In Situ](https://naas.geotechnical-engineering.co/lab-in-situ/)
+- [Laboratory](https://naas.geotechnical-engineering.co/laboratory/)
+- [Liquefaction](https://naas.geotechnical-engineering.co/liquefaction/)
+- [Masw](https://naas.geotechnical-engineering.co/masw/)
+- [Mat Foundations](https://naas.geotechnical-engineering.co/mat-foundations/)
+- [Piles](https://naas.geotechnical-engineering.co/piles/)
+- [Plate Load Test](https://naas.geotechnical-engineering.co/plate-load-test/)
+- [Resistivity](https://naas.geotechnical-engineering.co/resistivity/)
+- [Retaining Walls](https://naas.geotechnical-engineering.co/retaining-walls/)
+- [Rigid Pavement](https://naas.geotechnical-engineering.co/rigid-pavement/)
+- [Road Geotechnics](https://naas.geotechnical-engineering.co/road-geotechnics/)
+- [Sand Cone Density](https://naas.geotechnical-engineering.co/sand-cone-density/)
+- [Seismic](https://naas.geotechnical-engineering.co/seismic/)
+- [Seismic Isolation](https://naas.geotechnical-engineering.co/seismic-isolation/)
+- [Seismic Microzonation](https://naas.geotechnical-engineering.co/seismic-microzonation/)
+- [Seismic Refraction](https://naas.geotechnical-engineering.co/seismic-refraction/)
+- [Slope Stability](https://naas.geotechnical-engineering.co/slope-stability/)
+- [Slopes](https://naas.geotechnical-engineering.co/slopes/)
+- [Soft Ground Tunnels](https://naas.geotechnical-engineering.co/soft-ground-tunnels/)
+- [Spt Drilling](https://naas.geotechnical-engineering.co/spt-drilling/)
+- [Stone Columns](https://naas.geotechnical-engineering.co/stone-columns/)
+- [Test Pits](https://naas.geotechnical-engineering.co/test-pits/)
+- [Triaxial](https://naas.geotechnical-engineering.co/triaxial/)
+- [Vibrocompaction](https://naas.geotechnical-engineering.co/vibrocompaction/)
+
+## Contact
+- Website: https://naas.geotechnical-engineering.co/
+
+## About
+This site provides geotechnical engineering services in Naas, Ireland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
